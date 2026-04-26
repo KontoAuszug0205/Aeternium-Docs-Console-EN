@@ -131,6 +131,7 @@
 - Increased spawn rates:
   - **Legendary blueprints ~10%**
   - **Implants ~10%**
+  - Drop Table --> [Give me a hug](https://docs.google.com/spreadsheets/d/151qcZbbgpGMOUf9tLtzveymrU7SNJQjvF_A9i3zizXc/edit?usp=sharing)
 - Manuals:
   - **Dungeons ~10%**
   - **Supply Drops ~100%**
